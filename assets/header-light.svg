@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" role="img" aria-label="Xiamu — AI Engineering, Agent Runtimes &amp; Spec-Driven Systems">
+  <defs>
+    <pattern id="profDotLight" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.1" fill="#D6CFC2" />
+    </pattern>
+    <linearGradient id="profFadeLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F7F5F0" stop-opacity="1" />
+      <stop offset="55%" stop-color="#F7F5F0" stop-opacity="0.96" />
+      <stop offset="78%" stop-color="#F7F5F0" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#F7F5F0" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="profClipLight">
+      <rect x="0.5" y="0.5" width="1199" height="183" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#profClipLight)">
+    <rect width="1200" height="184" fill="#F7F5F0" />
+    <rect x="680" y="0" width="520" height="184" fill="url(#profDotLight)" />
+    <rect x="680" y="0" width="520" height="184" fill="url(#profFadeLight)" />
+
+    <!-- Name lockup -->
+    <text x="56" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="-0.4" fill="#171614">Xiamu</text>
+    <line x1="184" y1="54" x2="184" y2="80" stroke="#D5CEC2" stroke-width="1.2" />
+    <text x="200" y="76" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Serif SC', sans-serif" font-size="22" font-weight="500" fill="#5D574F">夏木</text>
+
+    <!-- Focus line -->
+    <text x="56" y="114" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14.5" fill="#5D574F">Spec-Driven AI Engineering  ·  Agent Runtimes  ·  Hardware-Facing AI Systems</text>
+
+    <!-- Subtle bottom hairline coordinates -->
+    <circle cx="62" cy="146" r="4" fill="#1B5E43" />
+    <text x="76" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#7A7368">bias = build real systems</text>
+
+    <!-- Right minimal geometric stamp -->
+    <rect x="932" y="64" width="212" height="56" rx="12" fill="#FCFBF8" stroke="#E2DDD2" stroke-width="1" />
+    <text x="952" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8C857A">CURRENT FOCUS</text>
+    <circle cx="956" cy="105" r="3.5" fill="#1B5E43" />
+    <text x="968" y="109" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#171614">Axiom · Agent Harness</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="183" rx="16" fill="none" stroke="#E5E0D5" stroke-width="1" />
+</svg>
